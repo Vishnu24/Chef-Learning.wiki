@@ -3,3 +3,5 @@ Welcome to the Chef-Learning wiki!
 Configure A Server With [configure](http://www.mechanicalfish.net/configure-a-server-with-chef-solo-in-five-minutes/) In Five Minutes.
 
 [CodeChef](http://www.codechef.com/getting-started)
+
+[Video Links](http://nathenharvey.com/blog/2012/12/06/learning-chef-part-1/)
