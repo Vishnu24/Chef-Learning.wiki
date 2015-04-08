@@ -5,3 +5,5 @@ Configure A Server With [configure](http://www.mechanicalfish.net/configure-a-se
 [CodeChef](http://www.codechef.com/getting-started)
 
 [Video Links](http://nathenharvey.com/blog/2012/12/06/learning-chef-part-1/)
+
+[Chef OverView](https://docs.chef.io/chef_overview.html)
