@@ -23,3 +23,5 @@ easy. Chef transforms infrastructure to code.
 [Install DK](https://docs.chef.io/install_dk.html)
 
 [PDF Doc](http://sambitmahanta.com/Docs/UsingChefinwindows.pdf)
+
+[Few Steps](http://blog.flux7.com/chef-tutorial-series-part-3-installation-in-3-steps)
