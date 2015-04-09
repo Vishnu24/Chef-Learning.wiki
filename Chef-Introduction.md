@@ -20,3 +20,4 @@ easy. Chef transforms infrastructure to code.
 
 
 [Cookbooks](https://github.com/websterclay/knife-github-cookbooks)
+[Install DK](https://docs.chef.io/install_dk.html)
