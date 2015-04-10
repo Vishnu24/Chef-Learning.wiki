@@ -7,4 +7,9 @@ Cook Book Creation
 Knife cookbook create cookbook example1
 
 Upload CookBook
+
 knife cookbook upload name
+
+starting client 
+
+knife bootstrap windows winrm ipaddress -x Administrator -P 'super_secret_password'
