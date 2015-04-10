@@ -27,3 +27,6 @@ easy. Chef transforms infrastructure to code.
 [Few Steps](http://blog.flux7.com/chef-tutorial-series-part-3-installation-in-3-steps)
 
 [Rest Chef API Doc](https://docs.chef.io/api_chef_server.html)
+
+
+[Startup Guide](http://tcotav.github.io/chefdk_getting_started.html)
