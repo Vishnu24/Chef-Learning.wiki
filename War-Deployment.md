@@ -1,0 +1,1 @@
+http://tcotav.github.io/chefdk_getting_started.html
