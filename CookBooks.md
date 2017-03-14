@@ -17,3 +17,5 @@ knife bootstrap windows winrm ipaddress -x Administrator -P 'super_secret_passwo
 Node creation
 
 knife node from file FILE
+
+http://gettingstartedwithchef.com/introducing-chef-server.html
