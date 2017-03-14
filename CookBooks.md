@@ -13,3 +13,7 @@ knife cookbook upload name
 starting client 
 
 knife bootstrap windows winrm ipaddress -x Administrator -P 'super_secret_password'
+
+Node creation
+
+knife node from file FILE
