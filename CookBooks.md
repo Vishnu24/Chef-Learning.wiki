@@ -24,3 +24,5 @@ http://gettingstartedwithchef.com/introducing-chef-server.html
 
 
 knife cookbook site download COOKBOOK_NAME [COOKBOOK_VERSION] (options)
+
+https://github.com/EtienneK/chef-spring-boot
